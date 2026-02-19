@@ -1,0 +1,12 @@
+newsapi-python
+google-api-python-client
+pandas
+textblob
+streamlit
+plotly
+python-dotenv
+emoji
+googletrans==4.0.0rc1
+vaderSentiment
+streamlit-antd-components
+langdetect
